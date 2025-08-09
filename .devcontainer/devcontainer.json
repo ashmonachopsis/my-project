@@ -1,0 +1,12 @@
+{
+  "name": "Node.js Dev",
+  "image": "mcr.microsoft.com/devcontainers/node:18",
+  "forwardPorts": [3000],
+  "extensions": [
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode"
+  ],
+  "settings": {
+    "terminal.integrated.defaultProfile.linux": "bash"
+  }
+}
