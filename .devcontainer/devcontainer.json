@@ -2,11 +2,18 @@
   "name": "Node.js Dev",
   "image": "mcr.microsoft.com/devcontainers/node:18",
   "forwardPorts": [3000],
-  "extensions": [
-    "dbaeumer.vscode-eslint",
-    "esbenp.prettier-vscode"
-  ],
-  "settings": {
-    "terminal.integrated.defaultProfile.linux": "bash"
+  "postCreateCommand": "npm install -g yarn pnpm eslint && npm install",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "ms-azuretools.vscode-docker"
+      ],
+      "settings": {
+        "editor.formatOnSave": true,
+        "eslint.alwaysShowStatus": true
+      }
+    }
   }
 }
